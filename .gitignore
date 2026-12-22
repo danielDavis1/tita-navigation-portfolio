@@ -1,0 +1,40 @@
+# Private working notes and original material
+notes/
+raw/
+originals/
+/*.webm
+/*.mp4
+/*.mov
+/*.mkv
+/*.png
+/*.jpg
+/*.jpeg
+
+# Maps and database sidecars
+*.db
+*.db-*
+*.db.*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+robot_config.yaml
+cyclonedds_config.xml
+
+# Build output and caches
+build/
+install/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.DS_Store

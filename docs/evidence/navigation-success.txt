@@ -1,0 +1,13 @@
+Source: retained navigation container logs, read on 2026-12-22.
+Times below are Unix timestamps from the original ROS log.
+These are software-reported goal successes, not an independent accuracy benchmark.
+No failure count, total trial count, distance ground truth or error measurement was available.
+
+[INFO] [1777525474.831756158] [bt_navigator]: Goal succeeded
+[INFO] [1777525502.234939406] [bt_navigator]: Goal succeeded
+[INFO] [1777525578.048350180] [bt_navigator]: Goal succeeded
+[INFO] [1777525768.762300539] [bt_navigator]: Goal succeeded
+[INFO] [1777525786.011089747] [bt_navigator]: Goal succeeded
+[INFO] [1777525474.799001810] [controller_server]: Reached the goal!
+
+First quoted success: 2026-04-30 13:04:34.831756 Asia/Shanghai.
